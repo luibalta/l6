@@ -1,0 +1,23 @@
+#EXTM3U 
+#EXTINF:-1, EVENTO 
+https://iaw5b.envivoslatam.org/disney5/tracks-v1a1/mono.m3u8?ip=190.92.67.14&token=9d696d14a1fafea270b1ab2c2c63606d28490a93-d1-1773027806-1772973806
+#EXTINF:-1, EVENTO 
+https://yce5o.envivoslatam.org/fox/tracks-v1a1/mono.m3u8?ip=190.92.67.14&token=9ad3e37e78d5bbf4465eac315a87d7a8e16fde77-aa-1773027882-1772973882
+#EXTINF:-1, EVENTO
+https://vg7ie.envivoslatam.org/espn2/tracks-v1a1/mono.m3u8?ip=190.92.67.14&token=65588cc6f7919af424974338f30b76341ae07189-d3-1773027920-1772973920
+#EXTINF:-1, EVENTO
+https://qzv4jmsc.fubohd.com/espn/mono.m3u8?token=6bef854a88583cb52dcd4284461e6ae51ff3536e-d7-1773000079-1772982079
+#EXTINF:-1, EVENTO
+https://yce5o.envivoslatam.org/espnplus3/tracks-v1a1/mono.m3u8?ip=190.92.67.14&token=401dfa48667540528f186f37bf7f31aee4f29c2f-6b-1773028095-1772974095
+#EXTINF:-1, EVENTO
+https://mainstreams.pro/hls/syaLqucEne4k.m3u8?st=JYwAofaird-yNEWOL36b0l7ZwbDadQ9WnUMVEfQKTxI&e=1772994152
+#EXTINF:-1, EVENTO
+https://mainstreams.pro/hls/24SDAZFcsqnj24.m3u8?st=AmKXba4SHGvzau7CAbHQ-L77aPV7ev_Z6MCYlQe9yKM&e=1772994197
+#EXTINF:-1, EVENTO
+https://mainstreams.pro/hls/eJmauBDCIf.m3u8?st=Xq7ubXrzh73GVNVOqrs10rfQReeeOEVBVC7i8lYsZfY&e=1772994243
+#EXTINF:-1, EVENTO
+https://mainstreams.pro/hls/377qj1h2727.m3u8?st=GpJEIWm3mNyR2j2vcVM5vagny0G7Zv2rUs1QWi1z81I&e=1772994331
+#EXTINF:-1, EVENTO
+https://mainstreams.pro/hls/dza5z8f69.m3u8?st=1Rw0kkG72K8vsdOXD3JkuYzgN_vGDx08-81GfKHWHoI&e=1772994369
+#EXTINF:-1, EVENTO
+https://mainstreams.pro/hls/ueyeztrazb4.m3u8?st=ReGJ7juy_ubtuFv1lI93wFtMrw4sqlg9NSN-7mgO78c&e=1772994408
